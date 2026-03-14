@@ -1,22 +1,21 @@
-📚 Library Management System
-A Java-based web application to manage a library's book inventory and member interactions.
+# Library Management System
 
+A Java-based web application for managing library operations such as book management, user registration, issuing books, and returning books.
 
-🚀 Features
+## Tech Stack
+- Java
+- Servlets
+- JSP
+- JDBC
+- MySQL
+- Apache Tomcat
 
-👨‍💼 Admin Panel
-        Issue and return books
-        Manage book inventory (add, update, delete)
+## Features
+- User registration & login
+- Admin dashboard
+- Add / update / delete books
+- Issue and return books
+- Transaction history
 
-🙋‍♂️ Member Login
-        Login with credentials
-        Search and view available books
-
-
-🛠️ Technologies Used
-        Java
-        JSP & Servlets
-        MySQL
-        HTML/CSS (for basic UI)
-
-
+## Author
+Jayesh Patil
