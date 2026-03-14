@@ -1,0 +1,6 @@
+/build/
+*.class
+*.log
+*.tmp
+bin/
+target/
